@@ -1,312 +1,272 @@
 {
   "BNB": [
     {
-      "price": 448.06,
-      "volume": 874848647
+      "price": 442.41,
+      "volume": 479302214
     },
     {
-      "price": 448.06,
-      "volume": 874848647
+      "price": 442.41,
+      "volume": 479302214
     }
   ],
   "XRP": [
     {
-      "price": 0.805493,
-      "volume": 1967622084
+      "price": 0.7814,
+      "volume": 1215103876
     },
     {
-      "price": 0.805493,
-      "volume": 1967622084
+      "price": 0.7814,
+      "volume": 1215103876
     }
   ],
   "SOL": [
     {
-      "price": 60.19,
-      "volume": 3836867780
+      "price": 58.31,
+      "volume": 2694600734
     },
     {
-      "price": 60.19,
-      "volume": 3836867780
+      "price": 58.31,
+      "volume": 2694600734
     }
   ],
   "FIGR_HELOC": [
     {
-      "price": 1.04,
-      "volume": 88847429
+      "price": 1.002,
+      "volume": 603578021
     },
     {
-      "price": 1.04,
-      "volume": 88847429
+      "price": 1.002,
+      "volume": 603578021
     }
   ],
   "TRX": [
     {
-      "price": 0.271435,
-      "volume": 343681089
+      "price": 0.268647,
+      "volume": 329523699
     },
     {
-      "price": 0.271435,
-      "volume": 343681089
+      "price": 0.268647,
+      "volume": 329523699
     }
   ],
   "HYPE": [
     {
-      "price": 62.79,
-      "volume": 1127905923
+      "price": 59.73,
+      "volume": 833670975
     },
     {
-      "price": 62.79,
-      "volume": 1127905923
+      "price": 59.73,
+      "volume": 833670975
     }
   ],
   "ZEC": [
     {
-      "price": 796.46,
-      "volume": 791725740
+      "price": 744.07,
+      "volume": 810352997
     },
     {
-      "price": 796.46,
-      "volume": 791725740
+      "price": 744.07,
+      "volume": 810352997
     }
   ],
   "LEO": [
     {
-      "price": 9.11,
-      "volume": 673682
+      "price": 9.3,
+      "volume": 956789
     },
     {
-      "price": 9.11,
-      "volume": 673682
+      "price": 9.3,
+      "volume": 956789
     }
   ],
   "DOGE": [
     {
-      "price": 0.04860164,
-      "volume": 527439964
+      "price": 0.04733835,
+      "volume": 414220763
     },
     {
-      "price": 0.04860164,
-      "volume": 527439964
+      "price": 0.04733835,
+      "volume": 414220763
     }
   ],
   "USDS": [
     {
-      "price": 1,
-      "volume": 358924810
+      "price": 0.999952,
+      "volume": 327575602
     },
     {
-      "price": 1,
-      "volume": 358924810
+      "price": 0.999952,
+      "volume": 327575602
     }
   ],
   "XMR": [
     {
-      "price": 346.38,
-      "volume": 52287649
+      "price": 346.69,
+      "volume": 43024993
     },
     {
-      "price": 346.38,
-      "volume": 52287649
+      "price": 346.69,
+      "volume": 43024993
     }
   ],
   "WBT": [
     {
-      "price": 49.86,
-      "volume": 231859217
+      "price": 48.7,
+      "volume": 159221891
     },
     {
-      "price": 49.86,
-      "volume": 231859217
+      "price": 48.7,
+      "volume": 159221891
     }
   ],
   "LINK": [
     {
-      "price": 7.42,
-      "volume": 217487816
+      "price": 7.23,
+      "volume": 171489517
     },
     {
-      "price": 7.42,
-      "volume": 217487816
+      "price": 7.23,
+      "volume": 171489517
     }
   ],
   "ADA": [
     {
-      "price": 0.130364,
-      "volume": 238424599
+      "price": 0.124705,
+      "volume": 194007229
     },
     {
-      "price": 0.130364,
-      "volume": 238424599
+      "price": 0.124705,
+      "volume": 194007229
     }
   ],
   "USDE": [
     {
-      "price": 0.999673,
-      "volume": 85138028
+      "price": 0.999264,
+      "volume": 74648781
     },
     {
-      "price": 0.999673,
-      "volume": 85138028
-    }
-  ],
-  "XLM": [
-    {
-      "price": 0.121394,
-      "volume": 100644654
-    },
-    {
-      "price": 0.121394,
-      "volume": 100644654
+      "price": 0.999264,
+      "volume": 74648781
     }
   ],
   "DAI": [
     {
-      "price": 1,
-      "volume": 222056174
+      "price": 0.999993,
+      "volume": 175036749
     },
     {
-      "price": 1,
-      "volume": 222056174
+      "price": 0.999993,
+      "volume": 175036749
+    }
+  ],
+  "XLM": [
+    {
+      "price": 0.117534,
+      "volume": 96480516
+    },
+    {
+      "price": 0.117534,
+      "volume": 96480516
     }
   ],
   "BCH": [
     {
-      "price": 185.49,
-      "volume": 114572023
+      "price": 182.86,
+      "volume": 74977313
     },
     {
-      "price": 185.49,
-      "volume": 114572023
+      "price": 182.86,
+      "volume": 74977313
     }
   ],
   "NEAR": [
     {
-      "price": 2.81,
-      "volume": 756037973
+      "price": 2.63,
+      "volume": 402351067
     },
     {
-      "price": 2.81,
-      "volume": 756037973
+      "price": 2.63,
+      "volume": 402351067
     }
   ],
   "RLUSD": [
     {
-      "price": 0.999995,
-      "volume": 653072980
+      "price": 0.999777,
+      "volume": 445495157
     },
     {
-      "price": 0.999995,
-      "volume": 653072980
+      "price": 0.999777,
+      "volume": 445495157
     }
   ],
   "XAUT": [
     {
-      "price": 3749.81,
-      "volume": 218499068
+      "price": 3645.34,
+      "volume": 208179577
     },
     {
-      "price": 3749.81,
-      "volume": 218499068
+      "price": 3645.34,
+      "volume": 208179577
     }
   ],
   "LTC": [
     {
-      "price": 36.03,
-      "volume": 202548434
+      "price": 36.41,
+      "volume": 249763617
     },
     {
-      "price": 36.03,
-      "volume": 202548434
+      "price": 36.41,
+      "volume": 249763617
     }
   ],
   "CC": [
     {
-      "price": 0.069558,
-      "volume": 9861749
+      "price": 0.068552,
+      "volume": 11120995
     },
     {
-      "price": 0.069558,
-      "volume": 9861749
-    }
-  ],
-  "AVAX": [
-    {
-      "price": 5.74,
-      "volume": 158901656
-    },
-    {
-      "price": 5.74,
-      "volume": 158901656
+      "price": 0.068552,
+      "volume": 11120995
     }
   ],
   "USDG": [
     {
-      "price": 1,
-      "volume": 450624434
+      "price": 0.999999,
+      "volume": 308522341
     },
     {
-      "price": 1,
-      "volume": 450624434
+      "price": 0.999999,
+      "volume": 308522341
     }
   ],
-  "SUI": [
+  "AVAX": [
     {
-      "price": 0.599936,
-      "volume": 258773976
+      "price": 5.62,
+      "volume": 128484407
     },
     {
-      "price": 0.599936,
-      "volume": 258773976
+      "price": 5.62,
+      "volume": 128484407
     }
   ],
   "PYUSD": [
     {
-      "price": 1,
-      "volume": 114776018
+      "price": 0.999937,
+      "volume": 134064331
     },
     {
-      "price": 1,
-      "volume": 114776018
+      "price": 0.999937,
+      "volume": 134064331
     }
   ],
-  "UNI": [
+  "SUI": [
     {
-      "price": 3.93,
-      "volume": 287182432
+      "price": 0.575782,
+      "volume": 186079395
     },
     {
-      "price": 3.93,
-      "volume": 287182432
-    }
-  ],
-  "USDY": [
-    {
-      "price": 1.16,
-      "volume": 3108972
-    },
-    {
-      "price": 1.16,
-      "volume": 3108972
-    }
-  ],
-  "EURSAFO": [
-    {
-      "price": 1.11,
-      "volume": 0
-    },
-    {
-      "price": 1.11,
-      "volume": 0
-    }
-  ],
-  "GRAM": [
-    {
-      "price": 0.764971,
-      "volume": 32733465
-    },
-    {
-      "price": 0.764971,
-      "volume": 32733465
+      "price": 0.575782,
+      "volume": 186079395
     }
   ],
   "USYC": [
@@ -319,24 +279,54 @@
       "volume": 0
     }
   ],
-  "HBAR": [
+  "USDY": [
     {
-      "price": 0.04875804,
-      "volume": 63822763
+      "price": 1.16,
+      "volume": 3093900
     },
     {
-      "price": 0.04875804,
-      "volume": 63822763
+      "price": 1.16,
+      "volume": 3093900
+    }
+  ],
+  "UNI": [
+    {
+      "price": 3.75,
+      "volume": 173734902
+    },
+    {
+      "price": 3.75,
+      "volume": 173734902
+    }
+  ],
+  "EURSAFO": [
+    {
+      "price": 1.099,
+      "volume": 0
+    },
+    {
+      "price": 1.099,
+      "volume": 0
+    }
+  ],
+  "GRAM": [
+    {
+      "price": 0.739901,
+      "volume": 28471030
+    },
+    {
+      "price": 0.739901,
+      "volume": 28471030
     }
   ],
   "USD1": [
     {
-      "price": 0.999064,
-      "volume": 521787972
+      "price": 0.998935,
+      "volume": 539331036
     },
     {
-      "price": 0.999064,
-      "volume": 521787972
+      "price": 0.998935,
+      "volume": 539331036
     }
   ],
   "BUIDL": [
@@ -349,314 +339,324 @@
       "volume": 0
     }
   ],
-  "SHIB": [
+  "HBAR": [
     {
-      "price": 0.00000332,
-      "volume": 46709606
+      "price": 0.04669925,
+      "volume": 50579331
     },
     {
-      "price": 0.00000332,
-      "volume": 46709606
-    }
-  ],
-  "CRO": [
-    {
-      "price": 0.03580084,
-      "volume": 6113396
-    },
-    {
-      "price": 0.03580084,
-      "volume": 6113396
-    }
-  ],
-  "TAO": [
-    {
-      "price": 152.36,
-      "volume": 158743607
-    },
-    {
-      "price": 152.36,
-      "volume": 158743607
-    }
-  ],
-  "QNT": [
-    {
-      "price": 120.28,
-      "volume": 44899353
-    },
-    {
-      "price": 120.28,
-      "volume": 44899353
-    }
-  ],
-  "OKB": [
-    {
-      "price": 81.88,
-      "volume": 25146928
-    },
-    {
-      "price": 81.88,
-      "volume": 25146928
+      "price": 0.04669925,
+      "volume": 50579331
     }
   ],
   "BTW": [
     {
-      "price": 2.39,
-      "volume": 26349457
+      "price": 2.81,
+      "volume": 29818156
     },
     {
-      "price": 2.39,
-      "volume": 26349457
+      "price": 2.81,
+      "volume": 29818156
     }
   ],
-  "PAXG": [
+  "SHIB": [
     {
-      "price": 3744.1,
-      "volume": 156861813
+      "price": 0.00000325,
+      "volume": 35743203
     },
     {
-      "price": 3744.1,
-      "volume": 156861813
+      "price": 0.00000325,
+      "volume": 35743203
+    }
+  ],
+  "CRO": [
+    {
+      "price": 0.03508852,
+      "volume": 4707510
+    },
+    {
+      "price": 0.03508852,
+      "volume": 4707510
+    }
+  ],
+  "TAO": [
+    {
+      "price": 144.41,
+      "volume": 117101519
+    },
+    {
+      "price": 144.41,
+      "volume": 117101519
+    }
+  ],
+  "OKB": [
+    {
+      "price": 80.4,
+      "volume": 19726452
+    },
+    {
+      "price": 80.4,
+      "volume": 19726452
+    }
+  ],
+  "QNT": [
+    {
+      "price": 115.61,
+      "volume": 34956529
+    },
+    {
+      "price": 115.61,
+      "volume": 34956529
     }
   ],
   "U": [
     {
-      "price": 1,
-      "volume": 233154541
+      "price": 0.999793,
+      "volume": 194448048
     },
     {
-      "price": 1,
-      "volume": 233154541
+      "price": 0.999793,
+      "volume": 194448048
     }
   ],
-  "PEPE": [
+  "PAXG": [
     {
-      "price": 0.00000361,
-      "volume": 283197289
+      "price": 3644.11,
+      "volume": 104500511
     },
     {
-      "price": 0.00000361,
-      "volume": 283197289
-    }
-  ],
-  "OUSD": [
-    {
-      "price": 0.999484,
-      "volume": 5418228
-    },
-    {
-      "price": 0.999484,
-      "volume": 5418228
+      "price": 3644.11,
+      "volume": 104500511
     }
   ],
   "USDF": [
     {
-      "price": 0.996169,
-      "volume": 1163603
+      "price": 0.995689,
+      "volume": 906161
     },
     {
-      "price": 0.996169,
-      "volume": 1163603
+      "price": 0.995689,
+      "volume": 906161
     }
   ],
-  "AAVE": [
+  "PEPE": [
     {
-      "price": 92.92,
-      "volume": 191310429
+      "price": 0.00000368,
+      "volume": 213588915
     },
     {
-      "price": 92.92,
-      "volume": 191310429
+      "price": 0.00000368,
+      "volume": 213588915
+    }
+  ],
+  "OUSD": [
+    {
+      "price": 0.999504,
+      "volume": 7556871
+    },
+    {
+      "price": 0.999504,
+      "volume": 7556871
     }
   ],
   "USDD": [
     {
-      "price": 0.997112,
-      "volume": 2336494
+      "price": 0.99889,
+      "volume": 2425207
     },
     {
-      "price": 0.997112,
-      "volume": 2336494
+      "price": 0.99889,
+      "volume": 2425207
     }
   ],
-  "ENA": [
+  "AAVE": [
     {
-      "price": 0.099843,
-      "volume": 416583332
+      "price": 90.33,
+      "volume": 147021711
     },
     {
-      "price": 0.099843,
-      "volume": 416583332
-    }
-  ],
-  "BFUSD": [
-    {
-      "price": 0.999051,
-      "volume": 5888526
-    },
-    {
-      "price": 0.999051,
-      "volume": 5888526
-    }
-  ],
-  "M": [
-    {
-      "price": 0.546829,
-      "volume": 2650510
-    },
-    {
-      "price": 0.546829,
-      "volume": 2650510
-    }
-  ],
-  "VVV": [
-    {
-      "price": 25.42,
-      "volume": 50140457
-    },
-    {
-      "price": 25.42,
-      "volume": 50140457
-    }
-  ],
-  "PIEVERSE": [
-    {
-      "price": 4.37,
-      "volume": 24410505
-    },
-    {
-      "price": 4.37,
-      "volume": 24410505
+      "price": 90.33,
+      "volume": 147021711
     }
   ],
   "RAIN": [
     {
-      "price": 0.00167123,
-      "volume": 8144822
+      "price": 0.00189903,
+      "volume": 11142995
     },
     {
-      "price": 0.00167123,
-      "volume": 8144822
+      "price": 0.00189903,
+      "volume": 11142995
+    }
+  ],
+  "BFUSD": [
+    {
+      "price": 0.998753,
+      "volume": 3922838
+    },
+    {
+      "price": 0.998753,
+      "volume": 3922838
+    }
+  ],
+  "ENA": [
+    {
+      "price": 0.093602,
+      "volume": 205280019
+    },
+    {
+      "price": 0.093602,
+      "volume": 205280019
+    }
+  ],
+  "M": [
+    {
+      "price": 0.532523,
+      "volume": 1720409
+    },
+    {
+      "price": 0.532523,
+      "volume": 1720409
+    }
+  ],
+  "PIEVERSE": [
+    {
+      "price": 4.4,
+      "volume": 18982814
+    },
+    {
+      "price": 4.4,
+      "volume": 18982814
     }
   ],
   "HTX": [
     {
       "price": 0.0000013,
-      "volume": 108397577
+      "volume": 30631050
     },
     {
       "price": 0.0000013,
-      "volume": 108397577
+      "volume": 30631050
     }
   ],
   "JST": [
     {
-      "price": 0.143652,
-      "volume": 21617131
+      "price": 0.143262,
+      "volume": 18867024
     },
     {
-      "price": 0.143652,
-      "volume": 21617131
+      "price": 0.143262,
+      "volume": 18867024
+    }
+  ],
+  "VVV": [
+    {
+      "price": 23.01,
+      "volume": 46790661
+    },
+    {
+      "price": 23.01,
+      "volume": 46790661
     }
   ],
   "ONDO": [
     {
-      "price": 0.231261,
-      "volume": 98237440
+      "price": 0.220738,
+      "volume": 50882797
     },
     {
-      "price": 0.231261,
-      "volume": 98237440
-    }
-  ],
-  "ASTER": [
-    {
-      "price": 0.398655,
-      "volume": 64391541
-    },
-    {
-      "price": 0.398655,
-      "volume": 64391541
-    }
-  ],
-  "SKY": [
-    {
-      "price": 0.04335784,
-      "volume": 10421081
-    },
-    {
-      "price": 0.04335784,
-      "volume": 10421081
+      "price": 0.220738,
+      "volume": 50882797
     }
   ],
   "USDGO": [
     {
-      "price": 1,
-      "volume": 24147385
+      "price": 0.999869,
+      "volume": 14459744
     },
     {
-      "price": 1,
-      "volume": 24147385
+      "price": 0.999869,
+      "volume": 14459744
+    }
+  ],
+  "ASTER": [
+    {
+      "price": 0.39854,
+      "volume": 46475541
+    },
+    {
+      "price": 0.39854,
+      "volume": 46475541
+    }
+  ],
+  "SKY": [
+    {
+      "price": 0.04054206,
+      "volume": 8342632
+    },
+    {
+      "price": 0.04054206,
+      "volume": 8342632
     }
   ],
   "DOT": [
     {
-      "price": 0.550155,
-      "volume": 97435285
+      "price": 0.537893,
+      "volume": 75230575
     },
     {
-      "price": 0.550155,
-      "volume": 97435285
+      "price": 0.537893,
+      "volume": 75230575
     }
   ],
   "BGB": [
     {
-      "price": 1.31,
-      "volume": 6980959
+      "price": 1.3,
+      "volume": 5008559
     },
     {
-      "price": 1.31,
-      "volume": 6980959
-    }
-  ],
-  "MORPHO": [
-    {
-      "price": 1.29,
-      "volume": 14540025
-    },
-    {
-      "price": 1.29,
-      "volume": 14540025
-    }
-  ],
-  "ICP": [
-    {
-      "price": 1.61,
-      "volume": 29280262
-    },
-    {
-      "price": 1.61,
-      "volume": 29280262
-    }
-  ],
-  "PUMP": [
-    {
-      "price": 0.00250107,
-      "volume": 68681811
-    },
-    {
-      "price": 0.00250107,
-      "volume": 68681811
+      "price": 1.3,
+      "volume": 5008559
     }
   ],
   "ALGO": [
     {
-      "price": 0.092214,
-      "volume": 92287299
+      "price": 0.098978,
+      "volume": 109687993
     },
     {
-      "price": 0.092214,
-      "volume": 92287299
+      "price": 0.098978,
+      "volume": 109687993
+    }
+  ],
+  "MORPHO": [
+    {
+      "price": 1.27,
+      "volume": 13544891
+    },
+    {
+      "price": 1.27,
+      "volume": 13544891
+    }
+  ],
+  "ICP": [
+    {
+      "price": 1.53,
+      "volume": 25654941
+    },
+    {
+      "price": 1.53,
+      "volume": 25654941
+    }
+  ],
+  "PUMP": [
+    {
+      "price": 0.00238431,
+      "volume": 49624865
+    },
+    {
+      "price": 0.00238431,
+      "volume": 49624865
     }
   ]
 }
